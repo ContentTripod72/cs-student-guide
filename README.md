@@ -1,13 +1,14 @@
 # Start Here
+
+#Update I have decided to leave this as a fun way to mess around with Claude and Obsidian and give my own thoughts on classes, but I am looking into cyber so this is not really what I want to spend the most time on so reach out if you have questions and I would honestly hand over the files if someone wants to make this a real roadmap. Talking to friends in CS I could turn this into a better more local rate my professor or I could turn it into more of a roadmap. I took inspiration from roadmap.sh and thought about doing that for CSUSM classes but decided to put my focus in other projects.
+
  
 My name is Owen, I made this with the goal of being that guide I wish I had going into Computer Science. I started at CSUSM January of 2024 and the entire industry has flipped since then. At the bottom of this section I'll make a longer story of my thoughts and how I hope it helps.
 
 A student-made map of the upper-division Computer Science classes at CSUSM, plus the math behind them. Open a class, follow its units in order, and use the **Search for** list in each note to learn more.
 
-**Not at CSUSM?** Go by the subject name. The course numbers and prerequisites are CSUSM's, but most computer science programs cover the same topics.
-
 ## Before you get here
-Take these intro classes first. They're required too, but this guide doesn't cover them yet.
+Take these intro classes first. They're required too, but this guide doesn't cover them as I wanted to focus on upper division classes.
 
 - CS 111: Computer Science 1
 - CS 211: Computer Science 2
