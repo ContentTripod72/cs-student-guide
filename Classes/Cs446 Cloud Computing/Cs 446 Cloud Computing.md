@@ -1,7 +1,6 @@
 ---
 class: CS 446
 title: Cloud Computing
-term: Spring 2027 (planned)
 status: planned
 tags: [class, cs]
 ---

@@ -1,12 +1,16 @@
 ---
 class: CS 351
 title: Programming Languages
-term: Fall 2025
 status: completed
 tags: [class, cs]
 ---
 
 # Cs 351 Programming Languages
+
+## My take
+This class is like what I'd imagine Soarin' Around the World at Disneyland is: you get a little bit of each language and then move on. It's mostly about the different types of programming languages, from functional ones to everyday ones like Python.
+
+Learn what the [different types](Concepts/Programming%20Paradigms.md) are before it starts, and be ready to use Codecademy. I needed a lot of it for help.
 
 ## Description
 Studies how common programming languages are designed and implemented: data and control structures, run-time storage, context-free grammars, language translation, programming paradigms, and parallel and distributed constructs.

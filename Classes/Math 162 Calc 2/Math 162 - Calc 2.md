@@ -1,12 +1,21 @@
 ---
 class: Math 162
 title: Calculus 2
-term: Fall 2026
 status: completed
 tags: [class, math]
 ---
 
 # Math 162 - Calculus 2
+
+## My take
+Calc 2 is hard, as everyone knows, but don't get wrapped up in that.
+
+Make sure your [antiderivatives](Concepts/Power%20Rule%20and%20Antiderivatives.md) are very strong, and do as much algebra as humanly possible. That will make or break the class if you mess up the algebra.
+
+Don't get behind. What worked for me was studying for several hours after every other class and doing the homework.
+
+## Who I watched
+- [The Organic Chemistry Tutor](https://youtu.be/3RwUIP9pMSo): amazing videos for this class.
 
 ## Description
 Covers techniques and applications of integration, sequences and series, power series, and parametric curves.

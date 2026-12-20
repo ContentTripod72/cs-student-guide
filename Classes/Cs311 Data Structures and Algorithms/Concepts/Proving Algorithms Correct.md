@@ -40,4 +40,4 @@ Treating passing tests as a proof. Tests can show a bug exists, but not that non
 [Recursion](Recursion.md), [Greedy Algorithms](Greedy%20Algorithms.md), [Selection, Insertion and Bubble Sort](Selection%2C%20Insertion%20and%20Bubble%20Sort.md)
 
 ---
-Previous: [Amortized Analysis](Amortized%20Analysis.md) · Next: [Arrays and Vectors](Arrays%20and%20Vectors.md)
+Previous: [Amortized Analysis](Amortized%20Analysis.md) · Next: [Pointers](Pointers.md)

@@ -1,7 +1,6 @@
 ---
 class: CS 478
 title: Deep Learning
-term: Spring 2027 (planned)
 status: planned
 tags: [class, cs]
 ---

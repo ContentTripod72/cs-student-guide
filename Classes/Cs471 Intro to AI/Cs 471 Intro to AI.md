@@ -1,15 +1,24 @@
 ---
 class: CS 471
 title: Intro to Artificial Intelligence
-term: Fall 2026
 status: completed
 tags: [class, cs]
 ---
 
 # CS 471 Intro to AI
 
+## My take
+The hardest part was the math you do by hand, like [k-fold](Concepts/Model%20Selection%20and%20Cross-Validation.md) and especially [entropy](Concepts/Entropy%20and%20Information%20Gain.md). I focused on the concepts way more than remembering how to compute things, so practice both.
+
+Definitely learn Python first and be proficient in it. I already was, and that helped a lot. I heard other people struggled with it for the first few weeks. You barely use Python in the CS major outside of this class, which is crazy to me. CSUSM does have [CS 321, Programming for Data Science](https://catalog.csusm.edu/preview_course_nopop.php?catoid=11&coid=43358&print=), which covers the basics.
+
+I really enjoyed the final project, but don't procrastinate. I did, and my last weekend was really stressful, but I locked in and got it done.
+
+## Who I watched
+- [CS50's Introduction to AI with Python](https://youtu.be/WbzNRTTrX0g): my best friend for concepts. I watched these on cardio days too.
+
 ## Description
-Introduces how intelligent systems are built: problem solving with search, game playing, knowledge representation, reasoning, planning, language processing and machine learning, with hands-on assignments. The Fall 2026 section spent most of its time on machine learning and deep learning.
+Introduces how intelligent systems are built: problem solving with search, game playing, knowledge representation, reasoning, planning, language processing and machine learning, with hands-on assignments. The section these notes come from spent most of its time on machine learning and deep learning.
 
 **Helps to know first:** [CS 311](../Cs311%20Data%20Structures%20and%20Algorithms/Cs%20311%20Data%20Structures%20and%20Algorithms.md), basic statistics and some Python. Check the current catalog for the official prerequisites.
 
@@ -21,7 +30,7 @@ This is a map, not a textbook. Each note tells you what a topic is, **what to se
 3. Move on when you can explain the topic in your own words.
 
 Each topic is marked:
-- **Class:** appeared in the Fall 2026 lecture notes
+- **Class:** appeared in one student's lecture notes
 - **Catalog:** named in the CSUSM course description, but not found in those notes
 - **Extra:** common in AI courses elsewhere, such as Berkeley, Stanford and Purdue
 
@@ -143,11 +152,11 @@ Each topic is marked:
 - [Forest Fire Linear Regression](../../Projects/Forest%20Fire%20Linear%20Regression.md)
 
 ## Not sure about
-- Anything taught after November 13: the lecture notes stop there
+- Topics from the end of the class: the lecture notes stop before then
 - The official syllabus and learning objectives: not found
 
 ## Sources for the topic list
-- One student's Fall 2026 lecture notes
+- One student's lecture notes
 - [CSUSM CS 471 course description](https://www.coursicle.com/csusm/courses/CS/471/)
 - [Berkeley CS 188](https://inst.eecs.berkeley.edu/~cs188/assets/cs188-syllabus-print-version.pdf)
 - [Stanford CS 221](https://stanford-cs221.github.io/autumn2025)

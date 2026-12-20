@@ -1,12 +1,18 @@
 ---
 class: CS 443
 title: Fundamentals of Database Systems
-term: Summer 2026
 status: completed
 tags: [class, cs]
 ---
 
 # CS 443 Fundamentals of Database Systems
+
+## My take
+The hardest part is the different trees ([B-Trees](Concepts/B-Trees.md) and [B+ Trees](Concepts/B%2B%20Trees.md)). Brush up on your [data structures](../Cs311%20Data%20Structures%20and%20Algorithms/Cs%20311%20Data%20Structures%20and%20Algorithms.md) first, and start learning SQL before the class begins.
+
+I used [Oracle Live SQL](https://freesql.com), now called FreeSQL, for all of my coding. It's free and runs in your browser, but it crashed on me a few times, so be wary of coding in a browser. Keep a copy of your work in a separate file.
+
+I took it over the summer, which made it way easier, because my section had no tests. Instead, an assignment worth 10% of the grade was due every three days, so my life revolved around them. It felt like an easy A, but only because I worked all three days and didn't let it catch up to me. The assignments can take a while.
 
 ## Description
 Covers the concepts and structures needed to design and implement database systems: ER diagrams, normalization, building databases in SQL, and using the relational model to study file organization, indexing and hashing, plus data integrity, security, reliability and query languages. It also briefly introduces NoSQL databases.

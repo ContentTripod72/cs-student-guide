@@ -61,3 +61,10 @@ I am still learning so much and navigating my way to a career in tech if it stay
 > **Classes I haven't taken yet**
 >
 > Linear Algebra, Operating Systems, Cloud Computing, Deep Learning and the Capstone Project. Those notes come from course descriptions and what is commonly taught. I'll update them as I finish each class.
+
+## YouTube channels I used
+I watched a lot of these doing cardio at the gym. It's a great way to at least get familiar with a topic before class.
+
+- [Jim Kurose](https://youtu.be/74sEFYBBRAY): networking
+- [CS50](https://youtu.be/WbzNRTTrX0g): AI and Python
+- [The Organic Chemistry Tutor](https://youtu.be/3RwUIP9pMSo): Calc 2

@@ -1,12 +1,14 @@
 ---
 class: CS 310
 title: Social Issues and Professional Practices in Computing
-term: Spring 2025
 status: completed
 tags: [class, cs]
 ---
 
 # Cs 310 Social Issues in Computing
+
+## My take
+An absolute breeze, with zero technical parts. It's just the ethics side of CS. Take it with [CS 311](../Cs311%20Data%20Structures%20and%20Algorithms/Cs%20311%20Data%20Structures%20and%20Algorithms.md), which is a lot of work.
 
 ## Description
 Looks at computing in society: ethics, law, intellectual property, privacy, professional communication, safety, reliability and sustainability, along with an introduction to the different areas of computer science.

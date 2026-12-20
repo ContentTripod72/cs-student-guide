@@ -1,12 +1,18 @@
 ---
 class: CS 331
 title: Computer Architecture
-term: Fall 2025
 status: completed
 tags: [class, cs]
 ---
 
 # Cs 331 Computer Architecture
+
+## My take
+This was a really hard step up from the prerequisite, CS 231. It felt like going from 0 to 1000 with how much they expected us to know about hardware.
+
+Brush up on your [assembly](Concepts/MIPS%20Assembly.md) beforehand. Make sure you know all the hardware pieces in a desktop too, and that will be a good start.
+
+The hardest part for me was [pipelining](Concepts/Pipelining.md). Learn the concept early and be prepared to spend a lot of time on it. [Pipeline Hazards](Concepts/Pipeline%20Hazards.md) and [Branch Prediction](Concepts/Branch%20Prediction.md) go with it.
 
 ## Description
 Covers how a computer is organized and how it runs instructions: its main components, machine instruction design, what happens inside during execution, and how different architectures compare.

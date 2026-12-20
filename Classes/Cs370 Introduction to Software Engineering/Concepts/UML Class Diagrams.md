@@ -6,7 +6,7 @@ tags: [cs, concept]
 ---
 Class: [Cs 370 Introduction to Software Engineering](../Cs%20370%20Introduction%20to%20Software%20Engineering.md)
 
-Diagrams showing each class with its attributes and methods; ours covered classes such as MainWindow, Database, Task, User and the test classes, and were drawn in Lucidchart.
+Diagrams showing each class with its attributes and methods. They can be drawn in a tool such as Lucidchart.
 
 ## Search for
 - UML class diagram tutorial

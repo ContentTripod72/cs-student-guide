@@ -1,7 +1,6 @@
 ---
 class: Math 264
 title: Introduction to Linear Algebra
-term: Winter 2027 (planned)
 status: planned
 tags: [class, math]
 ---
@@ -79,4 +78,4 @@ Each topic is marked:
 
 ## Sources for the topic list
 - [CSUSM catalog: MATH 264](https://catalog.csusm.edu/preview_course_nopop.php?catoid=10&coid=37423)
-- [A Spring 2025 CSUSM section's policies](https://public.csusm.edu/ssharif/264/CoursePolicies264.pdf)
+- [One CSUSM section's policies](https://public.csusm.edu/ssharif/264/CoursePolicies264.pdf)

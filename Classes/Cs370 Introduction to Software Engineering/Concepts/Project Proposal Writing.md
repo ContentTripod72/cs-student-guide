@@ -6,7 +6,7 @@ tags: [cs, concept]
 ---
 Class: [Cs 370 Introduction to Software Engineering](../Cs%20370%20Introduction%20to%20Software%20Engineering.md)
 
-The team's first written deliverable, describing the project's Purpose, Scope and User Characteristics (ours was StudyStack, a desktop task manager for students).
+The team's first written deliverable, describing the project's Purpose, Scope and User Characteristics.
 
 ## Search for
 - software project proposal template

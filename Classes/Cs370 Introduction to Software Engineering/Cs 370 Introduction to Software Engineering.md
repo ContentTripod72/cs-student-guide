@@ -1,12 +1,16 @@
 ---
 class: CS 370
 title: Introduction to Software Engineering
-term: Summer 2026
 status: completed
 tags: [class, cs]
 ---
 
 # CS 370 Introduction to Software Engineering
+
+## My take
+The whole point of this class is to work on a project as a team. Be prepared to work with random people and follow a real software development process. We used [Scrum](Concepts/Scrum%20Process.md) with one-week sprints and tracked our tickets in [Trello](Concepts/Trello%20Kanban%20Workflow.md), so get comfortable with both.
+
+I took it over the summer, so we only had 5 weeks. A lot of projects ended up being built around Gemini. My group wrote ours in C++ with Qt and only used AI to debug, so it looked the most barebones, but I liked that it wasn't just a Gemini plugin.
 
 ## Description
 Introduces software engineering fundamentals: development lifecycle, process models, object-oriented methods and ethics. Students practice project management and development activities (proposal, planning, requirements, design, implementation, testing) in a semester-long team, producing an SRS, an SDS and a working executable.

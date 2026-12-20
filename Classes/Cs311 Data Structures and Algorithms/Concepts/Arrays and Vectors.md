@@ -42,4 +42,4 @@ Going past the last valid index, which is n-1 and not n. In C++, also avoid keep
 [Linked Lists](Linked%20Lists.md), [Amortized Analysis](Amortized%20Analysis.md), [Matrices](Matrices.md), [Linear and Binary Search](Linear%20and%20Binary%20Search.md)
 
 ---
-Previous: [Proving Algorithms Correct](Proving%20Algorithms%20Correct.md) · Next: [Matrices](Matrices.md)
+Previous: [Pointers](Pointers.md) · Next: [Matrices](Matrices.md)

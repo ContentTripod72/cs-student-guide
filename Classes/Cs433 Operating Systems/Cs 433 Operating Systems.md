@@ -1,7 +1,6 @@
 ---
 class: CS 433
 title: Operating Systems
-term: Spring 2027 (planned)
 status: planned
 tags: [class, cs]
 ---

@@ -1,12 +1,19 @@
 ---
 class: Math 270
 title: Basic Discrete Mathematics
-term: 
 status: completed
 tags: [class, math]
 ---
 
 # Math 270 - Discrete Math
+
+## My take
+This is my favorite class I've ever taken. You can logic your way through the entire thing, and that's why I love math theory. My professor was amazing, and it felt like the class was made for me.
+
+Make sure you understand proofs, because that's the hardest part for most people. I honestly didn't need YouTube much, because I went to my professor with all my questions. Go to office hours.
+
+## Who I watched
+- [Discrete math video course](https://youtu.be/G9JxuWk7BDA): good if you need extra help.
 
 ## Description
 Introduces the math behind computer science: logic, methods of proof, sets, functions, relations, counting, graphs and trees.

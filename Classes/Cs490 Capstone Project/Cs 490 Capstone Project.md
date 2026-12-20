@@ -1,7 +1,6 @@
 ---
 class: CS 490
 title: Capstone Project
-term: Spring 2027 (planned)
 status: planned
 tags: [class, cs]
 ---

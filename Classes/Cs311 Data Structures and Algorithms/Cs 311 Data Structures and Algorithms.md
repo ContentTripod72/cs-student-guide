@@ -1,12 +1,16 @@
 ---
 class: CS 311
 title: Data Structures and Algorithms
-term: Spring 2025
 status: completed
 tags: [class, cs]
 ---
 
 # CS 311 Data Structures and Algorithms
+
+## My take
+This is a notoriously hard class.
+
+It's a lot to learn, so get a head start, however much you can. Start by making sure you're good with [recursion](Concepts/Recursion.md) and [pointers](Concepts/Pointers.md), because those are fundamental ideas. I'd take it with [CS 310](../Cs310%20Social%20Issues%20in%20Computing/Cs%20310%20Social%20Issues%20in%20Computing.md), since the ethics class is light.
 
 ## Description
 Covers the main ways to implement abstract data types and how long each one takes. It includes dictionaries, priority queues, matrices, balanced trees, graphs and relations, along with recursion, complexity, sorting and searching, undecidability, problem-solving strategies and heuristics.
@@ -51,6 +55,7 @@ How to describe and measure an algorithm.
 ### Stage 2: Linear structures
 Data arranged in a line.
 
+- [Pointers](Concepts/Pointers.md) (Extra)
 - [Arrays and Vectors](Concepts/Arrays%20and%20Vectors.md) (Core)
 - [Matrices](Concepts/Matrices.md) (Core)
 - [Linked Lists](Concepts/Linked%20Lists.md) (Core)
@@ -197,7 +202,7 @@ What computers cannot do quickly, or at all.
 
 ## Not sure about
 - Garbage collection, encryption, database modeling and intelligent systems: named in one past student's repository, not covered here
-- The exact topics, order and assignments in the Spring 2025 section: no syllabus was found
+- The exact topics, order and assignments in this student's section: no syllabus was found
 
 ## Where this goes next
 - [Cs 443 Fundamentals of Database Systems](../Cs443%20Fundamentals%20of%20Database%20Systems/Cs%20443%20Fundamentals%20of%20Database%20Systems.md): hashing and B-trees on disk

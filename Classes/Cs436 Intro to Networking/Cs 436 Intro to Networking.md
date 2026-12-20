@@ -1,12 +1,23 @@
 ---
 class: CS 436
 title: Intro to Networking
-term: Fall 2026
 status: completed
 tags: [class, cs]
 ---
 
 # Cs 436 Intro to Networking
+
+## My take
+The hardest part is how much information there is. My goal is a career in cyber and network security, so I'd already done a lot of TryHackMe and Hack The Box, and most of it wasn't new to me. If you're starting fresh, expect a lot more work.
+
+I'd definitely recommend starting the YouTube videos early. Do as much as you can, take notes, and learn what [Wireshark](Concepts/Packet%20Capture%20with%20Wireshark.md) is. I had a lot of fun with those labs, but again, this is my focus.
+
+## Who I watched
+- [Jim Kurose](https://youtu.be/74sEFYBBRAY): he co-wrote the textbook. This is the first video, so start here. I watched these doing cardio at the gym, which is a great way to at least get familiar.
+
+## Where I practiced
+- [TryHackMe](https://tryhackme.com): start with this one for sure.
+- [Hack The Box](https://www.hackthebox.com): go here next.
 
 ## Description
 Covers networking fundamentals: data communication, the OSI and TCP/IP models, the Internet, local to wide area networks, network security and basic web applications.
@@ -107,14 +118,6 @@ Each topic is marked:
 - Scapy and raw-socket code needs sudo to run.
 - The OS kernel can send an RST and kill a manually-built TCP connection if you're not careful.
 - Missing colons and bad indentation are the most common SyntaxErrors in socket code.
-
-## Helpful Video Channel
-Jim Kurose's YouTube channel (@JimKurose) — he's a co-author of the course textbook and the videos are genuinely great for review.
-
-- Channel: https://www.youtube.com/@JimKurose
-- Video: https://youtu.be/74sEFYBBRAY
-
-Not linked into individual concept notes below — direct video-to-concept links couldn't be reliably verified, so check the channel directly for topics you need.
 
 ## Sources for the topic list
 - [CSUSM catalog: CS 436](https://catalog.csusm.edu/preview_course_nopop.php?catoid=1&coid=468)
