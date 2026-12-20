@@ -6,14 +6,21 @@ A student-made map of the upper-division Computer Science classes at CSUSM, plus
 
 **Not at CSUSM?** Go by the subject name. The course numbers and prerequisites are CSUSM's, but most computer science programs cover the same topics.
 
-## Math
-| Class | What it covers | Take first |
-|---|---|---|
-| [Calculus 2 (Math 162)](Classes/Math%20162%20Calc%202/Math%20162%20-%20Calc%202.md) | Integration and series | Calculus 1 |
-| [Discrete Math (Math 270)](Classes/Math%20270%20Discrete%20Math/Math%20270%20-%20Discrete%20Math.md) | Logic, proofs, counting, graphs | Calculus 1 |
-| [Linear Algebra (Math 264)](Classes/Math%20264%20Linear%20Algebra/Math%20264%20-%20Linear%20Algebra.md) | Vectors, matrices, eigenvalues | Math 162 |
+## Before you get here
+Take these intro classes first. They're required too, but this guide doesn't cover them yet.
 
-## Core classes
+- CS 111: Computer Science 1
+- CS 211: Computer Science 2
+- CS 231: Assembly Language and Digital Circuits
+- Math 160: Calculus 1
+
+## Math
+| Class                                                    | What it covers                  | Take first |
+| -------------------------------------------------------- | ------------------------------- | ---------- |
+| [Calculus 2 (Math 162)](Classes/Math%20162%20Calc%202/Math%20162%20-%20Calc%202.md)             | Integration and series          | Calculus 1 |
+| [Discrete Math (Math 270)](Classes/Math%20270%20Discrete%20Math/Math%20270%20-%20Discrete%20Math.md)   | Logic, proofs, counting, graphs | Calculus 1 |
+| [Linear Algebra (Math 264)](Classes/Math%20264%20Linear%20Algebra/Math%20264%20-%20Linear%20Algebra.md) | Vectors, matrices, eigenvalues  | Calculus 2 |
+## Core Classes
 | Class | What it covers | Take first |
 |---|---|---|
 | [Social Issues in Computing (CS 310)](Classes/Cs310%20Social%20Issues%20in%20Computing/Cs%20310%20Social%20Issues%20in%20Computing.md) | Ethics, law and society | CS 111 |
@@ -63,7 +70,7 @@ I am still learning so much and navigating my way to a career in tech if it stay
 > Linear Algebra, Operating Systems, Cloud Computing, Deep Learning and the Capstone Project. Those notes come from course descriptions and what is commonly taught. I'll update them as I finish each class.
 
 ## YouTube channels I used
-I watched a lot of these doing cardio at the gym. It's a great way to at least get familiar with a topic before class.
+I watched a lot of these doing cardio at the gym. It's a great way to at least get familiar with a topic before class. These three are my tried and trusted there's plenty more good ones but I didn't want to put some I was eh about.
 
 - [Jim Kurose](https://youtu.be/74sEFYBBRAY): networking
 - [CS50](https://youtu.be/WbzNRTTrX0g): AI and Python
